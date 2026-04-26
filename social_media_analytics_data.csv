@@ -1,0 +1,151 @@
+Date,Platform,Post_Type,Impressions,Likes,Comments,Shares,Clicks,Hashtags
+2026-01-01,LinkedIn,Text,3357,365,27,49,87,#engineering #datascience
+2026-01-03,Facebook,Carousel,4470,258,37,25,352,#viral #update
+2026-01-04,X (Twitter),Video,5339,567,66,68,114,#startup #ipl
+2026-01-05,Facebook,Carousel,3065,170,23,5,211,#community #tips #foodie
+2026-01-05,X (Twitter),Text,2773,174,10,39,109,#cricket #startup #bmw
+2026-01-06,X (Twitter),Image,1728,175,13,18,39,#bmw #cricket #startup
+2026-01-06,LinkedIn,Text,1703,165,19,34,76,#python #career
+2026-01-07,Facebook,Text,1168,89,9,11,58,#viral #tips
+2026-01-07,Instagram,Video,9495,713,52,177,415,#coding #tech
+2026-01-07,X (Twitter),Image,1376,93,12,11,27,#bmw #startup #webdev
+2026-01-08,X (Twitter),Carousel,4761,261,38,62,400,#startup #cricket
+2026-01-09,Instagram,Video,4113,373,27,17,370,#vlog #lifestyle
+2026-01-09,Instagram,Carousel,4200,161,18,13,315,#coding #tech
+2026-01-10,LinkedIn,Carousel,4752,511,27,12,441,#networking #python #engineering
+2026-01-10,Facebook,Text,730,43,2,2,48,#foodie #travel #tips
+2026-01-10,X (Twitter),Carousel,2239,191,19,24,134,#news #bmw
+2026-01-11,Facebook,Image,3032,207,28,12,101,#viral #foodie #tips
+2026-01-12,Instagram,Video,6681,797,112,100,137,#developer #coding
+2026-01-12,X (Twitter),Carousel,3424,310,22,20,41,#news #bmw
+2026-01-12,Instagram,Image,1295,65,7,9,96,#bengaluru #developer #coding
+2026-01-13,Facebook,Text,3274,131,15,29,195,#foodie #update
+2026-01-14,X (Twitter),Carousel,5656,277,32,19,111,#webdev #ipl #cricket
+2026-01-15,Facebook,Carousel,4818,153,12,31,316,#community #foodie #update
+2026-01-15,LinkedIn,Text,2630,132,8,10,59,#hiring #datascience
+2026-01-16,X (Twitter),Text,2319,213,25,50,127,#news #webdev #bmw
+2026-01-16,X (Twitter),Video,6292,637,46,85,267,#news #bmw #cricket
+2026-01-17,LinkedIn,Carousel,4359,476,65,49,105,#networking #engineering #career
+2026-01-18,X (Twitter),Video,3627,202,26,36,81,#news #bmw #webdev
+2026-01-18,Instagram,Carousel,1863,114,9,19,157,#lifestyle #developer #bengaluru
+2026-01-18,LinkedIn,Text,2128,98,9,21,35,#career #networking
+2026-01-21,Facebook,Carousel,4531,263,21,62,288,#viral #update
+2026-01-21,LinkedIn,Carousel,5119,407,37,9,85,#networking #career
+2026-01-23,Facebook,Image,3416,386,49,44,240,#tips #viral
+2026-01-23,LinkedIn,Carousel,3976,124,12,10,388,#engineering #hiring #python
+2026-01-24,LinkedIn,Video,5712,542,29,56,427,#networking #datascience #python
+2026-01-28,LinkedIn,Video,10933,600,65,116,696,#hiring #datascience
+2026-01-28,X (Twitter),Text,2906,161,22,21,61,#news #cricket
+2026-01-31,X (Twitter),Carousel,1974,102,10,3,149,#bmw #cricket
+2026-01-31,Instagram,Carousel,3725,224,31,8,87,#lifestyle #bengaluru #vlog
+2026-02-01,X (Twitter),Video,11830,634,68,143,543,#cricket #bmw
+2026-02-02,Instagram,Image,1283,134,14,25,73,#coding #bengaluru
+2026-02-02,Instagram,Carousel,4148,167,21,36,349,#lifestyle #vlog
+2026-02-03,Instagram,Video,10454,581,69,109,841,#bengaluru #lifestyle #coding
+2026-02-04,X (Twitter),Text,671,32,4,7,25,#news #startup #cricket
+2026-02-04,Instagram,Image,2214,198,19,24,76,#coding #developer
+2026-02-05,Instagram,Video,3132,253,30,48,45,#coding #bengaluru #lifestyle
+2026-02-05,X (Twitter),Text,3480,402,37,85,182,#ipl #cricket
+2026-02-07,Facebook,Text,533,27,3,4,27,#tips #travel
+2026-02-07,LinkedIn,Image,814,61,6,11,46,#networking #hiring #python
+2026-02-07,LinkedIn,Video,10032,302,25,45,269,#networking #datascience
+2026-02-09,LinkedIn,Video,10684,1189,82,209,655,#python #datascience #engineering
+2026-02-09,LinkedIn,Carousel,4710,195,23,7,284,#hiring #networking #career
+2026-02-09,Instagram,Image,2758,250,36,27,205,#vlog #bengaluru
+2026-02-10,X (Twitter),Text,3060,168,24,4,81,#bmw #webdev #ipl
+2026-02-11,Facebook,Carousel,2356,252,20,45,84,#travel #community #foodie
+2026-02-12,LinkedIn,Text,1541,166,24,13,104,#engineering #networking #datascience
+2026-02-13,LinkedIn,Text,2257,148,18,13,86,#datascience #hiring #python
+2026-02-14,LinkedIn,Carousel,2709,138,8,9,173,#hiring #python
+2026-02-15,Facebook,Carousel,5217,283,21,13,142,#update #travel
+2026-02-15,Facebook,Image,1623,158,21,37,77,#foodie #viral
+2026-02-15,LinkedIn,Image,2693,295,26,48,64,#hiring #engineering
+2026-02-17,Instagram,Video,7295,602,79,142,144,#developer #tech
+2026-02-17,LinkedIn,Video,5646,443,56,62,56,#python #career #networking
+2026-02-19,Instagram,Image,2325,78,6,8,179,#tech #coding #bengaluru
+2026-02-22,Instagram,Video,8421,663,60,44,402,#vlog #developer
+2026-02-22,X (Twitter),Image,1848,200,28,23,170,#ipl #bmw
+2026-02-23,LinkedIn,Video,9211,837,117,135,341,#datascience #engineering
+2026-02-23,Instagram,Image,3092,255,26,59,87,#bengaluru #coding #developer
+2026-02-23,Instagram,Video,6185,585,51,65,143,#tech #developer
+2026-02-25,X (Twitter),Video,5088,171,14,40,496,#ipl #cricket
+2026-02-26,Facebook,Carousel,5739,405,30,14,68,#travel #viral
+2026-02-26,LinkedIn,Carousel,5470,223,32,35,172,#datascience #networking
+2026-02-27,Facebook,Text,470,18,1,3,17,#foodie #travel #tips
+2026-02-28,LinkedIn,Carousel,4090,464,66,10,269,#career #networking
+2026-03-01,X (Twitter),Text,2184,227,24,21,70,#ipl #news
+2026-03-01,LinkedIn,Video,9216,500,71,89,274,#career #hiring #engineering
+2026-03-02,Instagram,Video,11502,1019,144,62,720,#tech #developer #coding
+2026-03-04,X (Twitter),Text,518,33,3,6,38,#cricket #bmw #webdev
+2026-03-05,Instagram,Carousel,2451,94,13,4,124,#vlog #bengaluru #developer
+2026-03-06,LinkedIn,Carousel,5502,289,40,9,369,#career #engineering #datascience
+2026-03-11,Facebook,Video,7813,460,26,79,293,#viral #foodie #tips
+2026-03-12,LinkedIn,Text,1076,57,7,6,31,#engineering #datascience
+2026-03-12,Facebook,Carousel,1594,145,8,32,123,#community #tips #foodie
+2026-03-12,X (Twitter),Carousel,5951,380,54,83,584,#bmw #news
+2026-03-14,X (Twitter),Text,532,44,5,10,23,#bmw #cricket
+2026-03-14,LinkedIn,Video,9566,346,42,84,174,#python #engineering
+2026-03-14,LinkedIn,Text,2899,261,21,34,113,#hiring #datascience #networking
+2026-03-15,Facebook,Image,2978,273,17,56,284,#viral #community
+2026-03-15,Instagram,Image,1564,112,10,6,22,#tech #lifestyle #developer
+2026-03-16,LinkedIn,Image,3413,268,33,8,213,#career #networking
+2026-03-17,LinkedIn,Text,2040,157,14,14,82,#hiring #career #networking
+2026-03-19,Facebook,Image,3094,323,24,19,226,#tips #update #community
+2026-03-19,LinkedIn,Carousel,5396,405,59,50,447,#engineering #career #hiring
+2026-03-19,Facebook,Carousel,3551,114,8,19,310,#update #tips
+2026-03-19,X (Twitter),Carousel,3666,376,46,53,357,#webdev #bmw #ipl
+2026-03-20,Instagram,Video,9686,1109,86,198,286,#bengaluru #coding #tech
+2026-03-20,X (Twitter),Text,3346,369,34,84,167,#startup #news
+2026-03-20,LinkedIn,Image,1966,168,12,38,44,#engineering #datascience #python
+2026-03-21,LinkedIn,Video,7106,646,78,110,607,#engineering #career
+2026-03-21,Instagram,Carousel,4071,365,22,82,226,#coding #developer #lifestyle
+2026-03-22,Facebook,Text,1640,166,18,16,27,#foodie #community #travel
+2026-03-22,Instagram,Video,6457,347,20,26,385,#tech #developer
+2026-03-22,Instagram,Video,7708,923,115,110,145,#developer #bengaluru
+2026-03-23,X (Twitter),Text,1894,84,7,14,138,#bmw #cricket
+2026-03-24,X (Twitter),Video,4035,351,33,63,276,#cricket #webdev
+2026-03-26,LinkedIn,Image,505,21,1,4,31,#hiring #datascience
+2026-03-28,Facebook,Image,3076,364,21,40,124,#viral #update
+2026-03-28,Instagram,Carousel,5486,424,34,29,540,#tech #bengaluru
+2026-03-29,Facebook,Text,2712,238,35,22,264,#viral #foodie #community
+2026-03-31,Instagram,Video,9924,601,39,144,399,#developer #tech
+2026-03-31,LinkedIn,Text,1449,143,9,22,112,#hiring #datascience
+2026-04-01,Instagram,Video,10172,1212,124,194,434,#developer #lifestyle #coding
+2026-04-01,X (Twitter),Video,4139,141,10,12,71,#webdev #news
+2026-04-01,Instagram,Image,2984,105,5,2,118,#coding #developer
+2026-04-02,LinkedIn,Image,2274,75,5,15,204,#datascience #networking #python
+2026-04-03,LinkedIn,Video,10744,557,54,63,198,#datascience #python #networking
+2026-04-04,LinkedIn,Image,3098,238,22,57,47,#python #engineering #career
+2026-04-04,Facebook,Image,1844,157,14,26,149,#community #foodie
+2026-04-05,Instagram,Image,1526,79,5,3,116,#vlog #developer
+2026-04-05,Instagram,Video,9897,765,95,99,791,#developer #vlog
+2026-04-07,Instagram,Image,1368,61,6,4,63,#bengaluru #developer
+2026-04-07,Facebook,Carousel,3525,372,28,73,188,#tips #foodie
+2026-04-07,Instagram,Image,527,60,4,1,12,#developer #tech
+2026-04-07,Facebook,Image,592,63,4,3,42,#foodie #update
+2026-04-08,X (Twitter),Image,1056,57,8,3,52,#news #ipl
+2026-04-09,X (Twitter),Video,5248,518,40,24,287,#cricket #startup #news
+2026-04-10,Facebook,Video,11561,742,104,65,727,#tips #travel #community
+2026-04-10,LinkedIn,Carousel,2708,273,29,22,266,#networking #datascience
+2026-04-11,Instagram,Video,7342,443,52,75,636,#coding #developer #tech
+2026-04-11,LinkedIn,Text,2775,234,19,28,196,#engineering #hiring #career
+2026-04-11,Facebook,Carousel,5659,305,15,57,483,#viral #foodie #travel
+2026-04-11,Instagram,Image,1766,91,5,13,28,#vlog #bengaluru
+2026-04-13,LinkedIn,Video,11486,824,87,190,240,#python #networking
+2026-04-14,Facebook,Image,3193,373,55,64,235,#tips #viral #travel
+2026-04-15,Facebook,Video,6271,640,40,49,424,#travel #community #update
+2026-04-16,Instagram,Video,11031,435,63,72,933,#developer #bengaluru
+2026-04-17,X (Twitter),Text,2376,280,20,41,105,#webdev #ipl
+2026-04-17,Instagram,Image,749,28,1,5,62,#vlog #lifestyle
+2026-04-17,X (Twitter),Carousel,2847,151,20,19,235,#webdev #news #startup
+2026-04-19,X (Twitter),Text,1637,78,6,10,51,#bmw #ipl #startup
+2026-04-19,Instagram,Carousel,2491,253,26,7,144,#tech #vlog #coding
+2026-04-21,LinkedIn,Video,9511,1113,145,115,771,#datascience #networking
+2026-04-22,LinkedIn,Carousel,2322,252,23,35,118,#python #hiring
+2026-04-22,Instagram,Video,3634,389,28,80,186,#bengaluru #lifestyle #tech
+2026-04-23,X (Twitter),Carousel,3763,301,30,19,119,#news #bmw #cricket
+2026-04-23,Instagram,Image,1469,67,9,5,29,#coding #lifestyle #developer
+2026-04-23,X (Twitter),Image,950,51,7,9,22,#bmw #cricket #ipl
+2026-04-25,Facebook,Text,1983,119,8,21,85,#community #foodie #update
+2026-04-26,Instagram,Video,6114,323,39,6,570,#coding #developer
+2026-04-26,X (Twitter),Image,2305,256,30,14,114,#bmw #ipl #news
